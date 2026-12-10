@@ -1,7 +1,6 @@
-
 {
-  "version": "1.2.6",
-  "url": "https://github.com/daotaobanhangonline072025-bit/KKChat-Downloads/releases/download/v1.2.6/KKChat_Setup_x64_v1.2.6.exe",
-  "sha256": "C39089533397A93BFEB1AC8F6768C2F4D7F90A4F873E465F7356741FF8055B63",
-  "notes": "KK Chat v1.2.6 - Cai thien hien thi icon Excel, bo sung thong bao cap nhat moi khi khoi dong (De sau khong nhac lai trong phien), giu nguyen ho tro M4A, MP3, WAV, AAC va cac chuc nang hien co."
+    "version":  "1.2.8",
+    "url":  "https://github.com/daotaobanhangonline072025-bit/KKChat-Downloads/releases/download/v1.2.8/KKChat_Setup_x64_v1.2.8.exe",
+    "sha256":  "9389B67418E2E7C04CBD64FB8AA3926E33AE82FFCCADF75041A2EB88580626F7",
+    "notes":  "KK Chat v1.2.8 - Toi uu toc do mo hoi thoai, cai thien hien thi khung tin nhan, danh sach hoi thoai, icon hinh anh, video va tep dinh kem. Sua loi dan anh tu Clipboard, toi uu cache va giu nguyen cac chuc nang hien co."
 }
